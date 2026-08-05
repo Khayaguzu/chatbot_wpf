@@ -1,108 +1,72 @@
-# Cybersecurity Awareness Chatbot
+# Cybersecurity Awareness WPF App
 
-## Overview
-This application is a Cybersecurity Awareness Chatbot designed to educate users about online safety through interactive features including:
-- Chat interface for cybersecurity questions
-- Quiz functionality to test knowledge
-- Reminder system for security tasks
-- Activity logging
+A C# desktop application that helps beginners practise safer online behaviour through an interactive chatbot, a knowledge quiz, security-task reminders, and an activity log.
+
+## What it demonstrates
+
+- Multi-page WPF interface built with C# and XAML
+- Event-driven desktop application development
+- Cybersecurity education presented through guided interactions
+- Quiz state, scoring, and immediate feedback
+- Reminder creation and activity tracking
+- Separation of interface elements from application logic
 
 ## Features
 
-### 1. Chat Interface
-- Ask questions about various cybersecurity topics including:
-  - Passwords and authentication
-  - Phishing attacks
-  - Safe browsing practices
-  - VPN usage
-  - Malware protection
-  - Social engineering
-- View your activity history by typing "Ask Activity log"
+### Cybersecurity chatbot
 
-### 2. Quiz System
-- 10-question cybersecurity quiz with:
-  - Multiple choice questions
-  - True/False questions
-  - Instant feedback
-  - Score tracking
+Users can ask about passwords, phishing, malware, VPNs, safe browsing, and social engineering.
 
-### 3. Reminder System
-- Set reminders for security-related tasks:
-  - Add tasks with descriptions
-  - Set reminders for today or future dates
-  - View all active reminders
+### Knowledge quiz
 
-### 4. Activity Logging
-- Comprehensive logging of all user interactions
-- View complete activity history
+A ten-question quiz combines multiple-choice and true-or-false questions, provides immediate feedback, and tracks the user's score.
 
-## Usage Instructions
+### Security reminders
 
-1. **Startup**
-   - Enter your name to begin
-   - Click "Start" button
+Users can record security-related tasks and schedule reminders for later review.
 
-2. **Navigation**
-   - Use the left sidebar to switch between features:
-     - Chats: Cybersecurity Q&A
-     - Reminder: Task reminder system
-     - Quiz: Cybersecurity knowledge test
-     - Activity: View interaction history
-     - Exit: Close application
+### Activity log
 
-3. **Chat Interface**
-   - Type your cybersecurity questions
-   - Receive instant responses
-   - Type "exit" to end conversation
+The application records important interactions so users can review their recent learning activities.
 
-4. **Quiz**
-   - Answer multiple choice or true/false questions
-   - View immediate feedback
-   - Track your score progress
+## Technology
 
-5. **Reminders**
-   - Add tasks with "add task [description]"
-   - Set reminders with "remind [timeframe]"
-   - View reminders with "shows"
+- C#
+- WPF
+- XAML
+- .NET for Windows
 
-## Technical Details
+## Run locally
 
-- **Platform**: WPF (.NET Framework)
-- **Languages**: C#, XAML
-- **Dependencies**: None (all functionality built-in)
-- **Architecture**: MVVM-inspired with clear separation of UI and logic
+1. Clone the repository.
 
-## Code Structure
+```bash
+git clone https://github.com/Khayaguzu/chatbot_wpf.git
+cd chatbot_wpf
+```
 
-- **MainWindow.xaml**: UI layout and styling
-- **MainWindow.xaml.cs**: Core application logic including:
-  - Chat processing
-  - Quiz functionality
-  - Reminder system
-  - Activity logging
+2. Open the solution in Visual Studio on Windows.
+3. Restore any required packages.
+4. Build the solution and run the application.
 
-## Requirements
+The exact supported .NET version is defined by the project file in the repository.
 
-- .NET Framework 4.7.2 or later
-- Windows OS
+## Recruiter walkthrough
 
-## Installation
+1. Start the application and enter a name.
+2. Ask the chatbot a cybersecurity question.
+3. Complete several quiz questions and review the feedback.
+4. Add a reminder.
+5. Open the activity view to inspect the recorded actions.
 
-1. Clone or download the repository
-2. Open solution in Visual Studio
-3. Build and run the application
+## Roadmap
 
-## Known Issues
+- Refactor the application toward a complete MVVM architecture
+- Persist reminders and activity history between sessions
+- Add automated tests for quiz scoring and message handling
+- Improve accessibility and keyboard navigation
+- Add screenshots and a demonstration video
 
-- None currently reported
+## Purpose
 
-## Future Enhancements
-
-- Expand cybersecurity topic coverage
-- Add more quiz questions
-- Implement cloud sync for reminders
-- Add user authentication
-
-## License
-
-This project is open-source and available for educational purposes.
+This project was created for educational use and portfolio demonstration. It is not a substitute for professional security advice.
